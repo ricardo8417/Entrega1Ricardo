@@ -1,0 +1,16 @@
+[
+  {
+    "id": "d9eef38e-991d-4aa8-82cf-28c6504a0470",
+    "title": "Laptop",
+    "description": "Laptop gamer",
+    "code": "LP100",
+    "price": 25000,
+    "status": true,
+    "stock": 10,
+    "category": "Tecnología",
+    "thumbnails": [
+      "img/laptop1.png",
+      "img/laptop2.png"
+    ]
+  }
+]
